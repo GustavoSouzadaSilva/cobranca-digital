@@ -104,7 +104,7 @@ let mensagem = `Olá ${nome}, identificamos um valor em aberto de *R$ ${valor}*,
 *Por favor, como podemos regularizar?* 
 
 Segue a chave Pix para pagamento:
-CNPJ: 04.244.373/0002-40`;
+CNPJ: 34.199.150/0001-98`;
 
 let link = `https://wa.me/55${telefone}?text=${encodeURIComponent(mensagem)}`;
 
@@ -136,7 +136,7 @@ tabela.appendChild(tr);
 // 🚀 FUNÇÃO QUE ATUALIZA A PLANILHA
 function registrarCobranca(linha){
 
-const urlScript = "COLE_AQUI_SEU_LINK_DO_APPS_SCRIPT";
+const urlScript = "https://script.google.com/macros/s/AKfycbyJtYnqmtRuSeSYXGi4zBEYMwBgshFfQwPKUC7Lp_OQwE8nBw5-Il40dqlrOcRyhxA/exec";
 
 fetch(urlScript + "?linha=" + linha)
 .then(() => console.log("Cobrança registrada"))
